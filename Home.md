@@ -1,1 +1,1 @@
-Welcome to the iFix wiki!
+Este é o guia do projeto iFix, uma plataforma para contratação de serviços domésticos gerais.
