@@ -1,10 +1,10 @@
-Front-end
-Preparação do ambiente
-Ambiente Windows
-Configurando Ambiente
+# Front-end
+# Preparação do ambiente
+## Ambiente Windows
+## Configurando Ambiente
 Para configurar o ambiente no Windows instalaremos 2 dependências: Node e o Expo; bem como, o gerenciador de pacotes Chocolatey.
 
-Chocolatey
+## Chocolatey
 Para instalar o Node no Windows utilizaremos o gerenciador de pacotes do Windows, o Chocolatey. Que possibilita instalar dependências e ferramentas no sistema através de linha de comando.
 
 Abra o Prompt de Comando ou PowerShell como Adminstrador utilizando Windows + X.
@@ -29,7 +29,7 @@ Agora, verifique se o Chocolatey foi instalado com sucesso digitando no terminal
 
 $ choco
 
-Instalando o Node.
+## Instalando o Node.
 $ choco install -y nodejs.install
 
 Caso possua o Node já instalado em sua máquina, certifique-se que sua versão é superior à 7.
