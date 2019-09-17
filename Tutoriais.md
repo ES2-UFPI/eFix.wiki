@@ -61,26 +61,7 @@ $ brew install node
 
 Caso possua o Node já instalado em sua máquina, certifique-se que sua versão é superior à 7.
 ## Hello, World!
-A criação de um projeto Expo e execução do mesmo é feita de forma similar em todos os tipos de sistemas operacionais listados acima.
 
-No seu terminal de preferência digite o comando a seguir, ele cria um projeto Expo em uma pasta com o nome especificado depois de "init", que também será seu apelido.
-$ expo init nome-projeto
-
-Em seguida o CLI perguntará qual o Template desejado para o projeto, selecionaremos o "blank" já que é um template limpo.
-
-O próximo passo é digitar um Nome de Exibição para o app.
-
-Por último, será perguntado se deseja usar o Yarn para instalar as dependências do projeto (o Yarn, assim como o npm, é um gerenciador de dependências). Se o Yarn já estiver instalado em sua máquina você pode usá-lo se quiser. Se não tiver o Yarn, ou não quiser usá-lo selecione "n".
-
-Com o projeto já criado e as dependências já instaladas, acesse a pasta do projeto e rode-o, seguindo os comando abaixo:
-
-$ cd nome-projeto $ expo start
-
-Será aberta uma página no seu navegador com o QR Code que você pode usar para executar o Expo no seu celular, para isso é necessário baixar o aplicativo Expo disponível na Play Store e na App Store. Também é possível executar o aplicativo nos simuladores do Android e do iOS, no entanto preferimos usar um aparelho físico.
-
-Com o aplicativo baixado no seu aparelho, basta abri-lo, ler o QR Code e o aplicativo começará a carregar no seu celular.
-
-Para parar a execução volte ao terminal e use o atalho Ctrl + C, ou feche-o.
 
 ## Persistência
 O React Native provê um sistema de armazenamento assíncrono, não criptografado e chave-valor, o AsyncStorage. Para usá-lo basta fazer a seguinte importação no arquivo que você deseja fazer a persistência de dados:
