@@ -42,3 +42,15 @@ $ choco install -y nodejs.install
 ```
 
 Caso possua o Node já instalado em sua máquina, certifique-se que sua versão é superior à 7.
+
+## Instalando o Python2
+
+```
+$ choco install -y python2
+```
+
+## Instalando o JDK8
+
+```
+$ choco install -y jdk8
+```
