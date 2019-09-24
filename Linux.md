@@ -1,11 +1,15 @@
-# Ambiente Linux
 ## Configurando Ambiente
-Para configurar o ambiente no Linux instalaremos 2 dependências: Node e o Python 2.
+Para configurar o ambiente no Linux para desenvolvimento de uma aplicação em React Native instalaremos o Node, JDK e o Android Studio.
 
-## Instalando o Node.
+# Instalando o Node.
 >$ sudo apt install nodejs
 
-Em seguida será necessário instalar o gerenciador de pacotes do Node, o npm, por meio do seguinte comando:
+Agora iremos instalar o React Native por meio do gerenciador de pacotes do node, o npm. Portanto, verifique se ele
+se encontra instalado com o comando abaixo:
+
+>npm --version
+
+Caso não esteja, é necessário realizar a instalação. Para isso, utilize o seguinte comando:
 
 >$ sudo apt install npm
 
