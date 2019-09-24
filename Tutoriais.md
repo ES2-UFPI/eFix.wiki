@@ -25,7 +25,9 @@ Se aparecer como retorno a palavra "restricted", execute o próximo passo em seu
 
 Use este comando para instalar o Chocolatey:
 
-`$ Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))`
+```
+$ Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
+```
 
 Agora, verifique se o Chocolatey foi instalado com sucesso digitando no terminal:
 
