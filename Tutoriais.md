@@ -16,6 +16,7 @@ $ @"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -Inp
 ```
 
 Caso tenha escolhido powershell:
+
 `$ Get-ExecutionPolicy`
 
 Se aparecer como retorno a palavra "restricted", execute o próximo passo em seu terminal, caso não apareça, pule para o passo seguinte.
@@ -31,6 +32,7 @@ Agora, verifique se o Chocolatey foi instalado com sucesso digitando no terminal
 `$ choco`
 
 ## Instalando o Node.
+
 `$ choco install -y nodejs.install`
 
 Caso possua o Node já instalado em sua máquina, certifique-se que sua versão é superior à 7.
@@ -61,7 +63,6 @@ Com o Homebrew já instalados usaremos ele para instalar o Node, com o seguinte 
 `$ brew install node`
 
 Caso possua o Node já instalado em sua máquina, certifique-se que sua versão é superior à 7.
-
 
 ## Hello, World!
 
