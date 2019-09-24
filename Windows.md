@@ -66,3 +66,4 @@ Se tudo ocorreu bem até aqui, você poderá executar o seguinte comando:
 
 ```
 react-native -h
+```
