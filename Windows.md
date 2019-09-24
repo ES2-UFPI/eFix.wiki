@@ -72,4 +72,6 @@ react-native -h
 
 Para emular nossa aplicação será preciso um sistema Android, que pode ser tanto seu próprio smartphone ou um emulador configurado no sistema operacional. Para o emulador será necessário instalar o Android Studio.
 
-Faça o download do Android SDK através deste [link](https://developer.android.com/studio/index.html) e inicie a instalação do mesmo.
+Faça o download do Android SDK através deste [link](https://developer.android.com/studio/index.html) e faça a instalação do mesmo.
+
+Após a instalação será necessário configurar a variável ANDROID_HOME do ambiente. Para isso abra o Android Studio e selecione a opção SDK Manager nas configurações
