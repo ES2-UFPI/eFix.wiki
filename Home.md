@@ -3,4 +3,4 @@ O projeto é conduzido pelo grupo intitulado Aice, com os membros Álvaro Ian, I
 
 Especificação de Requisitos do projeto: [eFix_ERSw_1.0](https://docs.google.com/document/d/1PCRxCqiim57ph7al2W_o0klquC3tbfvxAA6y6ymooWI/edit)
 
-O eFix é um aplicativo desenvolvido para sistemas mobile sendo desenvolvido utilizando React Native, uma framework para desenvolvimento de aplicativos usando React JavaScript. Como todo bom projeto, desenvolvemos esta série de tutoriais para as tecnologias usadas no densenvolvimento do projeto, para quem se interessar entender o básico de como funciona e como foi o desenvolvimento do aplicativo.
+O eFix é um aplicativo desenvolvido para sistemas mobile sendo desenvolvido utilizando React Native, uma framework para desenvolvimento de aplicativos usando React JavaScript. Como todo bom projeto, desenvolvemos esta série de tutoriais para as tecnologias usadas no desenvolvimento do projeto, para quem se interessar entender o básico de como funciona e como foi o desenvolvimento do aplicativo.
