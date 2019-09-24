@@ -1,6 +1,10 @@
 Este é o home do projeto eFix, uma plataforma para contratação de serviços domésticos gerais, nosso objetivo é facilitar as relações contratuais entre prestadores de serviços e usuários interessados no trabalho oferecido.
 O projeto é conduzido pelo grupo intitulado Aice, com os membros Álvaro Ian, Isaías Carvalho, Caio Bruno e Edson Cavalcante.
 
+Documentação:
+
 Especificação de Requisitos do projeto: [eFix_ERSw_1.0](https://docs.google.com/document/d/1PCRxCqiim57ph7al2W_o0klquC3tbfvxAA6y6ymooWI/edit)
+
+Arquitetura do projeto: [eFix_Architecture_1.0](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 O eFix é um aplicativo desenvolvido para sistemas mobile sendo desenvolvido utilizando React Native, uma framework para desenvolvimento de aplicativos usando React JavaScript. Como todo bom projeto, desenvolvemos [esta série de tutoriais](https://github.com/ES2-UFPI/eFix/wiki/Tutoriais) para as tecnologias usadas no desenvolvimento do projeto, para quem se interessar entender o básico de como funciona e como foi o desenvolvimento do aplicativo.
