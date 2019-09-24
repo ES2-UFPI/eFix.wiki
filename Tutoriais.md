@@ -40,13 +40,6 @@ Agora, verifique se o Chocolatey foi instalado com sucesso digitando no terminal
 >$ choco install -y nodejs.install
 
 Caso possua o Node já instalado em sua máquina, certifique-se que sua versão é superior à 7.
-# Ambiente macOS
-## Configurando Ambiente
-Para configurar o ambiente no macOS instalaremos 2 dependências: Node e o python 2; bem como o gerenciador de pacotes Homebrew.
-
-Caso possua o Node já instalado em sua máquina, certifique-se que sua versão é superior à 7.
-
-## Hello, World!
 
 ## Persistência
 O React Native provê um sistema de armazenamento assíncrono, não criptografado e chave-valor, o AsyncStorage. Para usá-lo basta fazer a seguinte importação no arquivo que você deseja fazer a persistência de dados:
