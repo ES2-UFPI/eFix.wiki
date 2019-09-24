@@ -14,7 +14,3 @@ Com o Homebrew já instalados usaremos ele para instalar o Node, com o seguinte 
 >$ brew install node
 
 Caso possua o Node já instalado em sua máquina, certifique-se que sua versão é superior à 7.
-
-
-***
-Ola
