@@ -1,6 +1,8 @@
 Guias de configuração de ambiente
 
+- [MacOS](https://github.com/ES2-UFPI/eFix/wiki/MacOS)
 - [Linux](https://github.com/ES2-UFPI/eFix/wiki/Linux)
+- [Windows] (https://github.com/ES2-UFPI/eFix/wiki/Windows)
 
 # Front-end
 # Preparação do ambiente
