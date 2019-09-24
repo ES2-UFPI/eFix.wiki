@@ -74,4 +74,4 @@ Para emular nossa aplicação será preciso um sistema Android, que pode ser tan
 
 Faça o download do Android SDK através deste [link](https://developer.android.com/studio/index.html) e faça a instalação do mesmo.
 
-Após a instalação será necessário configurar a variável ANDROID_HOME do ambiente. Para isso abra o Android Studio e selecione a opção SDK Manager nas configurações
+Após a instalação será necessário configurar a variável ANDROID_HOME do ambiente. Para isso abra o Android Studio e selecione a opção SDK Manager nas configurações.
