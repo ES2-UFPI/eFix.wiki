@@ -16,4 +16,4 @@ Com o Homebrew já instalados usaremos ele para instalar o Node, com o seguinte 
 Caso possua o Node já instalado em sua máquina, certifique-se que sua versão é superior à 7.
 
 
-'import from your-mom'
+`import from your-mom`
