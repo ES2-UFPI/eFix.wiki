@@ -21,6 +21,6 @@ Caso não esteja, é necessário realizar a instalação. Para isso, utilize o s
 >$ sudo apt install npm
 
 Caso possua o Node já instalado em sua máquina, certifique-se que sua versão é superior à 7.<br>
-#Instalando o React Native CLI<
+# Instalando o React Native CLI<
 Agora que temos o gerenciador de pacotes instalados, execute o comando <br>
 >npm install -g react-native-cli
