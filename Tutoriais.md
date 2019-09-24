@@ -17,11 +17,11 @@ $ @"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -Inp
 
 Caso tenha escolhido powershell:
 
-`$ Get-ExecutionPolicy`
+>$ Get-ExecutionPolicy
 
 Se aparecer como retorno a palavra "restricted", execute o próximo passo em seu terminal, caso não apareça, pule para o passo seguinte.
 
-`$ Set-ExecutionPolicy AllSigned`
+>$ Set-ExecutionPolicy AllSigned
 
 Use este comando para instalar o Chocolatey:
 
