@@ -4,30 +4,45 @@ Para configurar o ambiente no Linux para desenvolvimento de uma aplicação em R
 ## **Instalando o Node**
 Algo muito importante de se notar é que é altamente recomendado não utilizar a versão mais atual do node contida no site oficial. Recomenda-se utilizar uma versão mais anterior e mais estável. No nosso caso utilizaremos a 8.x.<br>
 Para especificar que versão queremos instalar, utilizaremos o CURL. Instale com o comando<br>
->sudo apt-get install curl
+```
+sudo apt-get install curl
+```
 
 Agora, para instalar o nodejs execute<br>
->curl -sL https://deb.nodesource.com/setup_8.x | sudo -E<br>
+```
+curl -sL https://deb.nodesource.com/setup_8.x | sudo -E<br>
 bash -<br>
 sudo apt-get install -y nodejs
+```
 
 Agora iremos instalar o React Native por meio do gerenciador de pacotes do node, o npm. Portanto, verifique se ele
 se encontra instalado com o comando abaixo:
 
->npm --version
+
+```
+npm --version
+```
 
 Caso não esteja, é necessário realizar a instalação. Para isso, utilize o seguinte comando:
 
->$ sudo apt install npm
+```
+$ sudo apt install npm
+```
 
 Caso possua o Node já instalado em sua máquina, certifique-se que sua versão é superior à 7.<br>
 ## **Instalando o React Native CLI**
 Agora que temos o gerenciador de pacotes instalados, execute o comando <br>
->npm install -g react-native-cli
+```
+npm install -g react-native-cli
+```
 
 ## **Instalando o JDK8**
 Antes de instalar o JDK8 em si, é necessário instalar algumas bibliotecas primeiro. Execute o comando<br>
->sudo apt-get install lib32z1 lib32ncurses5 lib32bz2-1.0 lib32stdc++6
+```
+sudo apt-get install lib32z1 lib32ncurses5 lib32bz2-1.0 lib32stdc++6
+```
 
 E agora vamos instalar o JDK8 em si
->sudo apt-get install default-jdk
+```
+sudo apt-get install default-jdk
+```
