@@ -10,8 +10,8 @@ sudo apt-get install curl
 
 Agora, para instalar o nodejs execute<br>
 ```
-curl -sL https://deb.nodesource.com/setup_8.x | sudo -E<br>
-bash -<br>
+curl -sL https://deb.nodesource.com/setup_8.x | sudo -E
+bash -
 sudo apt-get install -y nodejs
 ```
 
