@@ -10,6 +10,7 @@ Para instalar o Node no Windows utilizaremos o gerenciador de pacotes do Windows
 Abra o Prompt de Comando ou PowerShell como Adminstrador utilizando Windows + X.
 
 Caso tenha escolhido prompt de comando:
+
 `$ @"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"`
 
 Caso tenha escolhido powershell:
