@@ -1,4 +1,4 @@
-## Ambiente Windows
+
 ## Configurando Ambiente
 Para configurar o ambiente no Windows instalaremos 2 dependências: Node e o Python 2; bem como, o gerenciador de pacotes Chocolatey.
 
