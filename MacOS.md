@@ -2,7 +2,7 @@
 # Ambiente macOS
 ## Configurando Ambiente
 Para configurar o ambiente no macOS instalaremos 2 dependências: Node e o python 2; bem como o gerenciador de pacotes Homebrew.
-*** Teste
+
 ## Instalando Homebrew
 O Homebrew é um gerenciador de pacotes para OS X muito famoso e útil. Vamos instalá-lo em nosso sistema como seguinte comando:
 
