@@ -54,3 +54,10 @@ $ choco install -y python2
 ```
 $ choco install -y jdk8
 ```
+## Instalando o React Native
+
+Após instalar todas as dependências acima rode este comando para instalar o React Native Cli
+
+```
+npm install -g react-native-cli
+```
