@@ -1,0 +1,1 @@
+Aqui se encontra o tutorial para configuração do ambiente de desenvolvimento em Linux
