@@ -2,7 +2,14 @@
 Para configurar o ambiente no Linux para desenvolvimento de uma aplicação em React Native instalaremos o Node, JDK e o Android Studio.
 
 # Instalando o Node.
->$ sudo apt install nodejs
+Algo muito importante de se notar é que é altamente recomendado não utilizar a versão mais atual do node contida no site oficial. Recomenda-se utilizar uma versão mais anterior e mais instável. No nosso caso utilizaremos a 8.x.<br>
+Para especificar que versão queremos instalar, utilizaremos o CURL. Instale com o comando<br>
+>sudo apt-get install curl
+
+Agora, para instalar o nodejs execute<br>
+>curl -sL https://deb.nodesource.com/setup_8.x | sudo -E
+bash -
+sudo apt-get install -y nodejs
 
 Agora iremos instalar o React Native por meio do gerenciador de pacotes do node, o npm. Portanto, verifique se ele
 se encontra instalado com o comando abaixo:
