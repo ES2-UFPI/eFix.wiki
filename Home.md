@@ -3,7 +3,7 @@ O projeto é conduzido pelo grupo intitulado Aice, com os membros Álvaro Ian, I
 
 # Documentação
 
-Especificação de Requisitos do projeto: <a href="https://docs.google.com/document/d/1PCRxCqiim57ph7al2W_o0klquC3tbfvxAA6y6ymooWI/edit" target="_blank">eFix_ERSw_1.0</a>
+Especificação de Requisitos do projeto: [eFix_ERSw_1.0](https://docs.google.com/document/d/1PCRxCqiim57ph7al2W_o0klquC3tbfvxAA6y6ymooWI/edit)
 
 Arquitetura do projeto: [eFix_Architecture_1.0](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
