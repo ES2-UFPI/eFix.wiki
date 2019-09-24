@@ -1,3 +1,7 @@
+Guias de configuração de ambiente
+
+- [Linux](https://github.com/ES2-UFPI/eFix/wiki/Linux)
+
 # Front-end
 # Preparação do ambiente
 ## Ambiente Windows
