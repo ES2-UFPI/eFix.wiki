@@ -56,8 +56,13 @@ $ choco install -y jdk8
 ```
 ## Instalando o React Native
 
-Após instalar todas as dependências acima rode este comando para instalar o React Native Cli
+Após instalar todas as dependências acima rode este comando para instalar o React Native Cli:
 
 ```
 npm install -g react-native-cli
 ```
+
+Se tudo ocorreu bem até aqui, você poderá executar o seguinte comando:
+
+```
+react-native -h
