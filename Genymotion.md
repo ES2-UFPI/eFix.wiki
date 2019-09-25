@@ -1,4 +1,4 @@
-# Configurando o emulador
+# Preparando o emulador
 
 Utilizaremos o Genymotion como emulador de Android.
 
