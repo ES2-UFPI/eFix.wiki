@@ -21,8 +21,8 @@ Em ambientes Windows basta instalar o software e abrí-lo através de suas aplic
 Para ambientes **Linux** é preciso um processo a mais. Extraia o arquivo .bin baixado no site em uma pasta a sua escolha e acesse-a via terminal. Na pasta do arquivo extraído execute o comando:
 
 ```
-chmod +x genymotion-2.2.2_x64.bin
-./genymotion-2.2.2_x64.bin
+chmod +x genymotion-3.0.2_x64.bin
+./genymotion-3.0.2_x64.bin
 ```
 
 **Altere o número da versão para a qual você baixou.**
