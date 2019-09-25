@@ -50,8 +50,8 @@ sudo su
 ```
 Insira sua senha caso seja solicitado.<br><br>
 
-Mova o arquivo baixado para o diretório onde deseja instalar.<br>
-Agora, vamos navegar até o diretório a ser instalado. Usaremos como exemplo /usr/java/<br>
+Mova o arquivo baixado para o diretório onde deseja instalar. Usaremos como exemplo /usr/java/<br>
+Agora, vamos navegar até o diretório a ser instalado.<br>
 ```
 cd /usr/java/
 ```
