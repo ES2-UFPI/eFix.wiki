@@ -88,4 +88,4 @@ Após isso, no terminal, execute<br>
 ```
 ~/Android/Sdk/tools/bin/sdkmanager  "platform-tools" "platforms;android-27" "build-tools;27.0.3"
 ```
-Aceite todas as solicitações.
+Aceite todas as solicitações usando y.
