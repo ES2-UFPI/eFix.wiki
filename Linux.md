@@ -42,14 +42,15 @@ Antes de instalar o JDK8 em si, é necessário instalar algumas bibliotecas prim
 sudo apt-get install lib32z1 lib32ncurses5 lib32bz2-1.0 lib32stdc++6
 ```
 
-E agora vamos instalar o JDK8 em si. Para isso, o recomendado é baixar no [site da Oracle](https://www.java.com/pt_BR/download/linux_manual.jsp).<br>
+E agora vamos instalar o JDK8. Para isso, o recomendado é baixar no [site da Oracle](https://www.java.com/pt_BR/download/linux_manual.jsp).<br>
 Agora que baixou o arquivo precisamos realizar a instalação. <br>
 É recomendado instalar em modo superusuário, então excute<br>
 ```
 sudo su
 ```
-Insira sua senha caso seja solicitado.<br>
-Mova o arquivo baixado para o diretório onde deseja instalar. Agora, vamos navegar até o diretório a ser instalado.<br>
+Insira sua senha caso seja solicitado.<br><br>
+
+Mova o arquivo baixado para o diretório onde deseja instalar. Agora, vamos navegar até o diretório a ser instalado. Usaremos como exemplo /usr/java/<br>
 ```
 cd /usr/java/
 ```
