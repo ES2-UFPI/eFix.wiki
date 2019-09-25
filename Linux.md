@@ -45,12 +45,18 @@ sudo apt-get install lib32z1 lib32ncurses5 lib32bz2-1.0 lib32stdc++6
 E agora vamos instalar o JDK8 em si. Para isso, o recomendado é baixar no [site da Oracle](https://www.java.com/pt_BR/download/linux_manual.jsp).<br>
 Agora que baixou o arquivo precisamos realizar a instalação. <br>
 É recomendado instalar em modo superusuário, então excute<br>
-`sudo su`
+```
+sudo su
+```
 Insira sua senha caso seja solicitado.<br>
 Mova o arquivo baixado para o diretório onde deseja instalar. Agora, vamos navegar até o diretório a ser instalado.<br>
-`cd /usr/java/`<br>
+```
+cd /usr/java/
+```
 Dentro do diretório, iremos descompactar e instalar o java com o comando<br>
-`tar zxvf "nome do seu arquivo".tar.gz`<br>
+```
+tar zxvf "nome do seu arquivo".tar.gz
+```
 O nome do arquivo é similar a "jre-8u73-linux-x64.tar.gz". Você pode deletar o arquivo caso queira economizar espaço em disco.<br>
 
 Caso você possua mais uma versão do Java instalado em seu computador, é necessário alternar para a versão instalada. Verifique a versão em uso com o comando<br>
