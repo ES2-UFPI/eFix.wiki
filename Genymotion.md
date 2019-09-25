@@ -53,7 +53,7 @@ Agora na tela principal podemos instalar qualquer dispositivo virtual Android da
 
 Após a instalação do dispositivo virtual ele aparecerá na lista de dispositivos instalados na tela inicial:
 
-Genymotion_Tela_Inicial2
+![Genymotion_Tela_Inicial2](https://i.imgur.com/y1EiL9O.png)
 
 Para executar o dispositivo virtual basta clicar duas vezes.
 
