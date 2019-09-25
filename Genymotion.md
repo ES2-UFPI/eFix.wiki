@@ -49,3 +49,4 @@ De volta no Genymotion na aba "ADB" das configurações selecione a opção "Use
 
 Genymotion_Settings_ADB
 
+Agora na tela principal podemos instalar qualquer máquina virtual Android da lista "Available templates". Procure usar sempre as versões mais recentes de Android. Para instalar basta clicar nos três pontos ao lado da máquina que queira instalar e clicar em "Install".
