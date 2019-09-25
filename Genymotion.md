@@ -10,3 +10,4 @@ Em ambientes Linux execute o comando:
 sudo apt-get install virtualbox
 ```
 
+Após a instalação do VirtualBox baixe o Genymotion acessando o link https://www.genymotion.com/fun-zone/ e criando uma conta no site.
