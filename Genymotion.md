@@ -37,7 +37,7 @@ Com isso o Genymotion será instalado no seu sistema e você poderá acessá-lo 
 
 Se tudo deu certo você verá essa tela:
 
-Genymotion_Tela_Inicial
+![Genymotion_Tela_Inicial](https://i.imgur.com/wsqdu2M.png)
 
 Clique em "Genymotion" depois em "Settings" no dropdown, na aba "Account" faça login com sua conta criada para baixar o programa.
 
