@@ -9,3 +9,10 @@ O back-end será composto por uma API desenvolvida na framework de JavaScript No
 ![Arquitetura_Tabela](https://imgur.com/spFuqme.png)
 
 Um diagrama geral de como funcionará é visto abaixo:
+
+![Arquitetura_diagrama_geral](https://imgur.com/tMqBYPg.png)
+
+O aplicativo, por sua vez, pode ser dividido no seguinte diagrama de componentes:
+
+![Arquitetura_diagrama_de_componentes](https://imgur.com/tMqBYPg.png)
+
