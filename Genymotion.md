@@ -26,3 +26,5 @@ chmod +x genymotion-2.2.2_x64.bin
 ```
 
 **Altere o número da versão para a qual você baixou.**
+
+Com isso o Genymotion será instalado no seu sistema e você poderá acessá-lo a partir da pasta de instalação.
