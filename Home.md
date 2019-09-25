@@ -20,6 +20,6 @@ Guias de configuração de ambiente
 
 # Colocando as Mãos na Massa
 
-Agora com todos o ambiente configurado, Let's get started, seguindo para o tutorial com o intuito de conhecer e programar o menor código funcional na linguagem de Programação Reactive Native:
+Agora com o ambiente configurado, Let's get started, seguindo para o tutorial com o intuito de conhecer e programar o menor código funcional na linguagem de Programação Reactive Native:
 
  - [Hello world! em React Native](https://github.com/ES2-UFPI/eFix/wiki/"Hello-World!"-em-React-Native)
