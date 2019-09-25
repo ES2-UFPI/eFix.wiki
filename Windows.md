@@ -78,4 +78,8 @@ Após a instalação será necessário configurar a variável ANDROID_HOME do am
 
 Nesta janela procure pelo campo "Android SDK Location", nele deve conter um caminho parecido com "C:\Users\username\AppData\Local\Android\Sdk", copie este caminho.
 
-Abra a configuração de Variáveis do Ambiente do Windows e clique em "Novo". Edite o nome da variável para ANDROID_HOME e seu valor para o caminho especificado nas configurações do Android SDK obtido anteriormente.
+Abra a configuração de Variáveis do Ambiente do Windows e clique em "Novo". Edite o nome da variável para ANDROID_HOME e seu valor para o caminho especificado nas configurações do Android SDK obtido anteriormente e clique em OK.
+
+***
+
+Agora com o ambiente configurado resta instalar o emulador Genymotion seguindo este [tutorial](https://www.eyes-only.net/)
