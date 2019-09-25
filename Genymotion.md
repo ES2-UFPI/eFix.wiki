@@ -3,3 +3,10 @@
 Utilizaremos o Genymotion como emulador de Android.
 
 Antes de instalá-lo propriamente dito devemos instalar o VirtualBox que rodará as máquinas virtuais Android. Para isso basta acessar o link https://www.virtualbox.org/wiki/Downloads.
+
+Em ambientes Linux execute o comando:
+
+```
+sudo apt-get install virtualbox
+```
+
