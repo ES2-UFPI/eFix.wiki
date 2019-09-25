@@ -17,3 +17,7 @@ Guias de configuração de ambiente
 - [MacOS](https://github.com/ES2-UFPI/eFix/wiki/MacOS)
 - [Linux](https://github.com/ES2-UFPI/eFix/wiki/Linux)
 - [Windows](https://github.com/ES2-UFPI/eFix/wiki/Windows)
+
+# Colocando as Mãos na Massa
+
+Agora com todos os ambientes configurados, Let's get started, seguindo para o tutorial com o intuito de conhecer e programar o menor código funcional na linguagem de Programação Reactive Native
