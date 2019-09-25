@@ -1,4 +1,4 @@
-# Implementação de Exemplo: Olá Mundo!
+# Exemplo de código aplicado: Fazendo Hello World! em React-Native
 ```
 import React, {Component} 'from react';
 
