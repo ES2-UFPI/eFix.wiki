@@ -43,7 +43,7 @@ Clique em "Genymotion" depois em "Settings" no dropdown, na aba "Account" faça 
 
 Após o login, ainda em "Settings" vá para a aba "ADB", nela é necessário informar o caminho da ANDROID_HOME que podemos encontrar no Android Studio indo para a janela "SDK Manager" na opção "Configure" da tela inicial. Copie o valor do "Android SDK Location" indicado na figura abaixo:
 
-Android_SDK_SDK_Manager
+![Android_SDK_SDK_Manager](https://i.imgur.com/Kgnp6TI.png)
 
 De volta no Genymotion na aba "ADB" das configurações selecione a opção "Use Custom Android SDK Tools" e cole o caminho do "Android SDK Location" no campo "Android SDK":
 
