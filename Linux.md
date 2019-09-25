@@ -88,4 +88,5 @@ Após isso, no terminal, execute<br>
 ```
 ~/Android/Sdk/tools/bin/sdkmanager  "platform-tools" "platforms;android-27" "build-tools;27.0.3"
 ```
-Aceite todas as solicitações usando y.
+Aceite todas as solicitações usando y.<br><br>
+Feito tudo isso, vamos instalar o nosso emulador, o [Gennymotion](https://github.com/ES2-UFPI/eFix/wiki/Genymotion).
