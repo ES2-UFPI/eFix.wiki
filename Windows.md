@@ -76,7 +76,7 @@ Faça o download do Android SDK através deste [link](https://developer.android.
 
 Após a instalação será necessário configurar a variável ANDROID_HOME do ambiente. Para isso abra o Android Studio e na aba de configurações "Configure" selecione a opção "SDK Manager", isso abrirá uma janela com as configurações do Android SDK.
 
-![](https://drive.google.com/file/d/1JUC4sWObCrBLPYX2NalT-hbGqPv9RxCC/view)
+![Android_SDK_Tela_Inicial](https://drive.google.com/file/d/1JUC4sWObCrBLPYX2NalT-hbGqPv9RxCC/view)
 
 Nesta janela procure pelo campo "Android SDK Location", nele deve conter um caminho parecido com "C:\Users\username\AppData\Local\Android\Sdk", copie este caminho.
 
