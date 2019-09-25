@@ -47,7 +47,7 @@ Após o login, ainda em "Settings" vá para a aba "ADB", nela é necessário inf
 
 De volta no Genymotion na aba "ADB" das configurações selecione a opção "Use Custom Android SDK Tools" e cole o caminho do "Android SDK Location" no campo "Android SDK":
 
-Genymotion_Settings_ADB
+![Genymotion_Settings_ADB](https://i.imgur.com/lMD4SGO.png)
 
 Agora na tela principal podemos instalar qualquer dispositivo virtual Android da lista "Available templates". Procure usar sempre as versões mais recentes de Android. Para instalar basta clicar nos três pontos ao lado da máquina que queira instalar e clicar em "Install".
 
