@@ -15,3 +15,14 @@ sudo apt-get install virtualbox
 ## Instalando o Genymotion
 
 Após a instalação do VirtualBox baixe o Genymotion Personal Edition acessando o link https://www.genymotion.com/fun-zone/ e criando uma conta no site.
+
+Em ambientes Windows basta instalar o software e abrí-lo através de suas aplicações.
+
+Para ambientes **Linux** é preciso um processo a mais. Extraia o arquivo .bin baixado no site em uma pasta a sua escolha e acesse-a via terminal. Na pasta do arquivo extraído execute o comando:
+
+```
+chmod +x genymotion-2.2.2_x64.bin
+./genymotion-2.2.2_x64.bin
+```
+
+**Altere o número da versão para a qual você baixou.**
