@@ -47,7 +47,11 @@ E agora vamos instalar o JDK8 em si
 sudo apt-get install default-jdk
 ```
 Caso você possua mais uma versão do Java instalado em seu computador, é necessário alternar para a versão instalada. Verifique a versão em uso com o comando<br>
-`java --version`
+```
+java --version
+```
 Caso a resposta recebida seja diferente da 8, execute o comando<br>
-`sudo update-alternatives --config java`
+```
+sudo update-alternatives --config java
+```
 Agora selecione a versão 8 do JDK inserindo o numero referente a ela.<br>
