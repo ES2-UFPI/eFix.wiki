@@ -82,4 +82,4 @@ Abra a configuração de Variáveis do Ambiente do Windows e clique em "Novo". E
 
 ***
 
-Agora com o ambiente configurado resta instalar o emulador Genymotion seguindo este [tutorial](https://www.eyes-only.net/).
+Agora com o ambiente configurado resta instalar o emulador Genymotion seguindo este [tutorial](https://github.com/ES2-UFPI/eFix/wiki/Genymotion).
