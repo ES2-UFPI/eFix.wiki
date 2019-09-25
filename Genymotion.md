@@ -40,3 +40,12 @@ Se tudo deu certo você verá essa tela:
 Genymotion_Tela_Inicial
 
 Clique em "Genymotion" depois em "Settings" no dropdown, na aba "Account" faça login com sua conta criada para baixar o programa.
+
+Após o login, ainda em "Settings" vá para a aba "ADB", nela é necessário informar o caminho da ANDROID_HOME que podemos encontrar no Android Studio indo para a janela "SDK Manager" na opção "Configure" da tela inicial. Copie o valor do "Android SDK Location" indicado na figura abaixo:
+
+Android_SDK_SDK_Manager
+
+De volta no Genymotion na aba "ADB" das configurações selecione a opção "Use Custom Android SDK Tools" e cole o caminho do "Android SDK Location" no campo "Android SDK":
+
+Genymotion_Settings_ADB
+
