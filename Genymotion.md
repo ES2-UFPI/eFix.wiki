@@ -1,4 +1,4 @@
-# Instalando o Genymotion
+# Configurando o emulador
 
 Utilizaremos o Genymotion como emulador de Android.
 
@@ -11,5 +11,7 @@ Em ambientes Linux execute o comando:
 ```
 sudo apt-get install virtualbox
 ```
+
+## Instalando o Genymotion
 
 Após a instalação do VirtualBox baixe o Genymotion Personal Edition acessando o link https://www.genymotion.com/fun-zone/ e criando uma conta no site.
