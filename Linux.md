@@ -70,3 +70,20 @@ Caso a resposta recebida seja diferente da 8, execute o comando<br>
 sudo update-alternatives --config java
 ```
 Agora selecione a versão 8 do JDK inserindo o numero referente a ela.<br>
+# Instalando o Android SDK
+Para poder emular ou criar aplicativos android precisamos instalar o SDK. Para isso acesse o site do [Android Studio](https://developer.android.com/studio/#downloads) e baixe a opção "Command line tools only" compatível com seu sistema.<br>
+Terminado o download, crie uma pasta para instalar o SDK<br>
+```
+mkdir ~/Android/Sdk
+```
+Descompacte o arquivo na pasta criada.<br><br>
+Vamos agora configurar as variáveis de ambiente do sistema. No explorador de arquivos, vá até sua pasta pessoal e procure pelos arquivos `~/.bash_profile`, `~/.profile` ou `~/.zshrc`. Caso não esteva visualizando nenhum dos arquivos, é porquê arquivos iniciados por ponto são ocultos. Para que se tornem visíveis digite `Ctrl+h`.<br>
+Abra um destes arquivos e cole o conteúdo abaixo ao fim dele
+```
+export ANDROID_HOME=~/Android/Sdk
+export PATH=$PATH:$ANDROID_HOME/tools
+export PATH=$PATH:$ANDROID_HOME/platform-tools
+```
+Após isso, no terminal, execute<br>
+```~/Android/Sdk/tools/bin/sdkmanager  "platform-tools" "platforms;android-27" "build-tools;27.0.3" ```
+Aceite todas as solicitações.
