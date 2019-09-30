@@ -1,7 +1,7 @@
 Este é o home do projeto eFix, uma plataforma para contratação de serviços domésticos gerais, nosso objetivo é facilitar as relações contratuais entre prestadores de serviços e usuários interessados no trabalho oferecido.
 O projeto é conduzido pelo grupo intitulado Aice, com os membros Álvaro Ian, Isaías Carvalho, Caio Bruno e Edson Cavalcante.
 
-[Product Backlog](https://docs.google.com/spreadsheets/d/1I9TYbSD9ww8hmAzQG8Ipx-Qnh2zhkYkrDkRVIVRdg6s/edit#gid=0)
+[Product Backlog](https://docs.google.com/spreadsheets/d/1I9TYbSD9ww8hmAzQG8Ipx-Qnh2zhkYkrDkRVIVRdg6s/edit?usp=sharing)
 
 # Documentação
 
