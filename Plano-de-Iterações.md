@@ -1,6 +1,7 @@
 # Iteração 1
 ## Informações do Sprint
 
+|---------------|
 | Data de início | 02/10/2019 |
 | Data de Término | - |
 | Total de Pontos |  |
