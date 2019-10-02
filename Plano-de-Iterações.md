@@ -6,6 +6,7 @@
 - Total de Pontos: 54
 - Duração: 15 dias
 
+## Atividades do Sprint
 ### Cadastrar Serviço
 - Criar classe serviço
 - Criar tela de cadastro de serviços
