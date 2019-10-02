@@ -1,8 +1,6 @@
 Este é o home do projeto eFix, uma plataforma para contratação de serviços domésticos gerais, nosso objetivo é facilitar as relações contratuais entre prestadores de serviços e usuários interessados no trabalho oferecido.
 O projeto é conduzido pelo grupo intitulado Aice, com os membros Álvaro Ian, Isaías Carvalho, Caio Bruno e Edson Cavalcante.
 
-[Product Backlog](https://docs.google.com/spreadsheets/d/1I9TYbSD9ww8hmAzQG8Ipx-Qnh2zhkYkrDkRVIVRdg6s/edit?usp=sharing)
-
 # Documentação
 
 Especificação de Requisitos do projeto: [eFix_ERSw_1.0](https://docs.google.com/document/d/1PCRxCqiim57ph7al2W_o0klquC3tbfvxAA6y6ymooWI/edit)
@@ -10,6 +8,8 @@ Especificação de Requisitos do projeto: [eFix_ERSw_1.0](https://docs.google.co
 Arquitetura do projeto: [eFix_Architecture_1.0](https://github.com/ES2-UFPI/eFix/wiki/Arquitetura-do-projeto)
 
 Planos de Iterações: [Plano de Iterações](https://github.com/ES2-UFPI/eFix/wiki/Plano-de-Itera%C3%A7%C3%B5es)
+
+[Product Backlog](https://docs.google.com/spreadsheets/d/1I9TYbSD9ww8hmAzQG8Ipx-Qnh2zhkYkrDkRVIVRdg6s/edit?usp=sharing)
 
 # Tecnologias
 
