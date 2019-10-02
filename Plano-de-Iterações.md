@@ -1,10 +1,12 @@
 # Iteração 1
 ## Informações do Sprint
 
-- Data de Início: 02/10/2019
-- Data de término: -
-- Total de Pontos: 54
-- Duração: 15 dias
+| Descrição       | Valor      |
+|-----------------|------------|
+| Data de Início  | 02/10/2019 |
+| Data de Término | -          |
+| Total de Pontos | 54         |
+| Duração         | 15 dias    |
 
 ## Atividades do Sprint
 ### Cadastrar Serviço
