@@ -11,7 +11,7 @@
 ## Estórias do Sprint
 
 |Numero      |Estória                 |Pontos     |
-|-------------------------------------------------|
+|------------|------------------------|-----------|
 |1           |Cadastrar Serviço       |15         |
 |2           |Realizar Busca          |13         |
 |3           |Listagem de Serviços    |8          |
