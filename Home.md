@@ -9,6 +9,8 @@ Especificação de Requisitos do projeto: [eFix_ERSw_1.0](https://docs.google.co
 
 Arquitetura do projeto: [eFix_Architecture_1.0](https://github.com/ES2-UFPI/eFix/wiki/Arquitetura-do-projeto)
 
+Planos de Iterações: [Plano de Iterações](https://github.com/ES2-UFPI/eFix/wiki/Plano-de-Itera%C3%A7%C3%B5es)
+
 # Tecnologias
 
 O eFix é um aplicativo desenvolvido para sistemas mobile sendo desenvolvido utilizando React Native, uma framework para desenvolvimento de aplicativos usando React JavaScript. Como todo bom projeto, desenvolvemos [esta série de tutoriais](https://github.com/ES2-UFPI/eFix/wiki/Tutoriais) para as tecnologias usadas no desenvolvimento do projeto, para quem se interessar entender o básico de como funciona e como foi o desenvolvimento do aplicativo.
