@@ -13,7 +13,7 @@ Estórias do Projeto: [Product Backlog](https://docs.google.com/spreadsheets/d/1
 
 
 # Configuração de Ambiente
-O eFix é um aplicativo desenvolvido para sistemas mobile sendo desenvolvido utilizando React Native, uma framework para desenvolvimento de aplicativos usando React JavaScript. Como todo bom projeto, desenvolvemos [esta série de tutoriais](https://github.com/ES2-UFPI/eFix/wiki/Tutoriais) para as tecnologias usadas no desenvolvimento do projeto, para quem se interessar entender o básico de como funciona e como foi o desenvolvimento do aplicativo.<br>
+O eFix é um aplicativo desenvolvido para sistemas mobile sendo desenvolvido utilizando React Native, uma framework para desenvolvimento de aplicativos usando React JavaScript. Como todo bom projeto, desenvolvemos esta série de tutoriais para as tecnologias usadas no desenvolvimento do projeto, para quem se interessar entender o básico de como funciona e como foi o desenvolvimento do aplicativo.<br>
 Guias de configuração de ambiente<br>
 - [MacOS](https://github.com/ES2-UFPI/eFix/wiki/MacOS)
 - [Linux](https://github.com/ES2-UFPI/eFix/wiki/Linux)
