@@ -9,6 +9,7 @@
 | Duração         | 15 dias    |
 
 ## Estórias do Sprint
+
 |Numero      |Estória                 |Pontos     |
 |-------------------------------------------------|
 |1           |Cadastrar Serviço       |15         |
