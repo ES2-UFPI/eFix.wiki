@@ -9,7 +9,7 @@ Arquitetura do projeto: [eFix_Architecture_1.0](https://github.com/ES2-UFPI/eFix
 
 Planos de Iterações: [Plano de Iterações](https://github.com/ES2-UFPI/eFix/wiki/Plano-de-Itera%C3%A7%C3%B5es)
 
-[Product Backlog](https://docs.google.com/spreadsheets/d/1I9TYbSD9ww8hmAzQG8Ipx-Qnh2zhkYkrDkRVIVRdg6s/edit?usp=sharing)
+Estórias do Projeto: [Product Backlog](https://docs.google.com/spreadsheets/d/1I9TYbSD9ww8hmAzQG8Ipx-Qnh2zhkYkrDkRVIVRdg6s/edit?usp=sharing)
 
 # Tecnologias
 
