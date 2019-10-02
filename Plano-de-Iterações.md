@@ -15,4 +15,5 @@
 |1           |Cadastrar Serviço       |15         |
 |2           |Realizar Busca          |13         |
 |3           |Listagem de Serviços    |8          |
-|4           |Filtragem de Busca      |18         |
+|4           |Filtragem por Categoria |9          |`
+|5           |Filtragem por Preço     |9          |
