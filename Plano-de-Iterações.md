@@ -4,15 +4,14 @@
 | Descrição       | Valor      |
 |-----------------|------------|
 | Data de Início  | 02/10/2019 |
-| Data de Término | -          |
+| Data de Término | 16/10/2019 |
 | Total de Pontos | 54         |
 | Duração         | 15 dias    |
 
-## Atividades do Sprint
-### Cadastrar Serviço
-
-### Realizar Busca de todos os serviços
-
-### Listagem de Serviços 
-
-### Filtragem de Busca
+## Estórias do Sprint
+|Numero      |Estória                 |Pontos     |
+|-------------------------------------------------|
+|1           |Cadastrar Serviço       |15         |
+|2           |Realizar Busca          |13         |
+|3           |Listagem de Serviços    |8          |
+|4           |Filtragem de Busca      |18         |
