@@ -36,11 +36,7 @@ $ choco
 ```
 
 ## Instalando o Node.
-
-```
-$ choco install -y nodejs.install
-```
-
+Algo muito importante de se notar é que é altamente recomendado não utilizar a versão mais atual do node contida no site oficial. Recomenda-se utilizar uma versão anterior e mais estável também conhecida como LTS, de Long Term Support. Visite o [site do Node.js](https://nodejs.org/en/) e faça o download do arquivo e proceda com a instalação.<br><br>
 Caso possua o Node já instalado em sua máquina, certifique-se que sua versão é superior à 7.
 
 ## Instalando o Python2
