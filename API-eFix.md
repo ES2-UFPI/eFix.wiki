@@ -9,20 +9,21 @@ Assim as funções estarão visíveis para serem usadas.<br>
 <br>
 Os métodos da API são de acesso assíncrono aos dados contidos no Firebase. Portanto, para utilizá-los se faz necessário o uso do prefixo `await` antes da chamada do método. Exemplo:<br>
 `const response = await api.getServices();`
-<br>
+
+
 ## **Metodos da API**
 ### **getServices()**
 Recupera todos os serviços cadastrados.
 #### **Argumentos**
-O método não recebe nenhum argumento.<br>
+O método não recebe nenhum argumento.
+
 #### **Retorno**
 O método retorna um *json* com um único campo chamado "servicos" que tem como valor um array contendo um *json* por elemento, sendo estes por sua vez representam um serviço específico com todos os seus dados.
 O método retorna um um erro caso seja impossível realizar a recuperação dos serviços.
-
-<br>
+]
 ### **getServicesByCategory()**
 Retorna todos os serviços de uma categoria específica.
-<br>
+
 #### **Argumentos**
 O método recebe como argumento uma *String* com o nome da categoria que deve ser retornada.<br>
 #### **Retorno**
@@ -31,7 +32,7 @@ O método retorna um um erro caso seja impossível realizar a recuperação dos 
 
 ### **getServicesByCategory()**
 Retorna um serviço específico.
-<br>
+
 #### **Argumentos**
 O método recebe como argumento uma *String* com o ID do serviço que deve ser retornado.<br>
 #### **Retorno**
@@ -40,7 +41,7 @@ O método retorna um um erro caso seja impossível realizar a recuperação do s
 
 ### **createService()**
 Cria um serviço novo no banco de dados.
-<br>
+
 #### **Argumentos**
 O método recebe como argumento um *json* contendo os dados do novo serviço. O *json* deve ser o seguinte formato:<br>
 ```
