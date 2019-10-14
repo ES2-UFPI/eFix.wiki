@@ -5,7 +5,8 @@ O arquivo `eFix/eFix/src/services/API.js` fornece funções de encapsulamento pa
 Para isso é necessário realizar a importação do arquivo para poder utilizá-las. No cabeçalho do arquivo deve-se inserir<br>
 `import api from './services/API';`<br>
 Isto supondo que o arquivo no qual está sendo feita a importação se encontra na pasta `eFix/eFix/src/`<br>
-Assim as funções estarão visíveis para serem usadas.<br><br>
+Assim as funções estarão visíveis para serem usadas.<br>
+<br>
 Os métodos da API são de acesso assíncrono aos dados contidos no Firebase. Portanto, para utilizá-los se faz necessário o uso do prefixo `await` antes da chamada do método. Exemplo:<br>
 `const response = await api.getServices();`
 <br>
