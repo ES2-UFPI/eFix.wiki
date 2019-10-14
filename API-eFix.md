@@ -54,5 +54,5 @@ O método recebe como argumento um *json* contendo os dados do novo serviço. O 
 }
 ```
 <br>
-#### **Retorno**
+#### **Retorno**<br>
 O método retorna um um erro caso seja impossível realizar a criação do serviço.
