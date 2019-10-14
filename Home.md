@@ -11,6 +11,7 @@ Planos de Iterações: [Plano de Iterações](https://github.com/ES2-UFPI/eFix/w
 
 Estórias do Projeto: [Product Backlog](https://docs.google.com/spreadsheets/d/1I9TYbSD9ww8hmAzQG8Ipx-Qnh2zhkYkrDkRVIVRdg6s/edit?usp=sharing)
 
+Documentação da API: [API](https://github.com/ES2-UFPI/eFix/wiki/API-eFix)
 
 # Configuração de Ambiente
 O eFix é um aplicativo desenvolvido para sistemas mobile sendo desenvolvido utilizando React Native, uma framework para desenvolvimento de aplicativos usando React JavaScript. Como todo bom projeto, desenvolvemos esta série de tutoriais para as tecnologias usadas no desenvolvimento do projeto, para quem se interessar entender o básico de como funciona e como foi o desenvolvimento do aplicativo.<br>
