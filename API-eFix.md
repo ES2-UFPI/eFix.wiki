@@ -44,7 +44,7 @@ Cria um serviço novo no banco de dados.
 #### **Argumentos**
 O método recebe como argumento um *json* contendo os dados do novo serviço. O *json* deve ser o seguinte formato:<br>
 ```
- {
+{
         "categoria": "Jardinagem",
         "descricao": "Aparo sua grama baratinho",
         "id_prestador": "zeca0332",
