@@ -51,7 +51,7 @@ O método recebe como argumento um *json* contendo os dados do novo serviço. O 
         "id_servico": "suadh0uhu1uh232ewqeq1",
         "nome": "Aparo de Grama",
         "preco": "20"
-    }
+}
 ```
 <br>
 #### **Retorno**
