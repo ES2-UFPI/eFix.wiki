@@ -17,6 +17,8 @@ Recupera todos os serviços cadastrados.
 O método não recebe nenhum argumento.<br>
 #### **Retorno**
 O método retorna um *json* com um único campo chamado "servicos" que tem como valor um array contendo um *json* por elemento, sendo estes por sua vez representam um serviço específico com todos os seus dados.
+O método retorna um um erro caso seja impossível realizar a recuperação dos serviços.
+
 <br>
 ### **getServicesByCategory()**
 Retorna todos os serviços de uma categoria específica.
@@ -25,6 +27,7 @@ Retorna todos os serviços de uma categoria específica.
 O método recebe como argumento uma *String* com o nome da categoria que deve ser retornada.<br>
 #### **Retorno**
 O método retorna um *json* com um único campo chamado "servicos" que tem como valor um array contendo um *json* por elemento, sendo estes por sua vez representam um serviço específico com todos os seus dados.
+O método retorna um um erro caso seja impossível realizar a recuperação dos serviços.
 
 ### **getServicesByCategory()**
 Retorna um serviço específico.
@@ -32,4 +35,24 @@ Retorna um serviço específico.
 #### **Argumentos**
 O método recebe como argumento uma *String* com o ID do serviço que deve ser retornado.<br>
 #### **Retorno**
-O método retorna um *json* com um único campo chamado "servicos" que tem como valor um array contendo um *json* por elemento, sendo estes por sua vez representam um serviço específico com todos os seus dados.
+O método retorna um *json* com um único campo chamado "servicos" que tem como valor um array contendo um *json* por elemento, sendo estes por sua vez representam um serviço específico com todos os seus dados.<br>
+O método retorna um um erro caso seja impossível realizar a recuperação do serviço.
+
+### **createService()**
+Cria um serviço novo no banco de dados.
+<br>
+#### **Argumentos**
+O método recebe como argumento um *json* contendo os dados do novo serviço. O *json* deve ser o seguinte formato:<br>
+```
+ {
+        "categoria": "Jardinagem",
+        "descricao": "Aparo sua grama baratinho",
+        "id_prestador": "zeca0332",
+        "id_servico": "suadh0uhu1uh232ewqeq1",
+        "nome": "Aparo de Grama",
+        "preco": "20"
+    }
+```
+<br>
+#### **Retorno**
+O método retorna um um erro caso seja impossível realizar a criação do serviço.
