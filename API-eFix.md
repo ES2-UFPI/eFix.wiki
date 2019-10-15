@@ -39,6 +39,15 @@ O método recebe como argumento uma *String* com o ID do serviço que deve ser r
 O método retorna um *json* com um único campo chamado "servicos" que tem como valor um array contendo um *json* por elemento, sendo estes por sua vez representam um serviço específico com todos os seus dados.<br>
 O método retorna um um erro caso seja impossível realizar a recuperação do serviço.
 
+### **getServicesUnderPrice()**
+Retorna um serviço específico.
+
+#### **Argumentos**
+O método recebe como argumento uma *String* com o valor máximo dos serviços que devem ser retornados.<br>
+#### **Retorno**
+O método retorna um *json* com um único campo chamado "servicos" que tem como valor um array contendo um *json* por elemento, sendo estes por sua vez representam um serviço específico com todos os seus dados.<br>
+O método retorna um um erro caso seja impossível realizar a recuperação do serviço.
+
 ### **createService()**
 Cria um serviço novo no banco de dados.
 
