@@ -36,17 +36,17 @@ meta estabelecida implementando todas as funcionalidades previstas.
 |-----------------|------------|
 | Data de Início  | ??/10/2019 |
 | Data de Término | ??/10/2019 |
-| Total de Pontos | ??         |
+| Total de Pontos | 37         |
 | Duração         | 15 dias    |
 
 ## Estórias do Sprint
 
 |Numero      |Estória                        |Pontos     |
 |------------|-------------------------------|-----------|
-|1           |Ordenação da busca por serviço |10         |
-|2           |Aprimorar filtragem            |8          |
-|3           |Categorias de serviço          |5          |
+|1           |Ordenação da busca por serviço |3          |
+|2           |Aprimorar filtragem            |5          |
+|3           |Categorias de serviço          |2          |
 |4           |Perfil de prestador de serviço |8          |
-|5           |Alternar entre perfis          |8          |
-|6           |Contratação de serviços        |8          |
-|7           |Agendamento de serviços        |8          |
+|5           |Alternar entre perfis          |2          |
+|6           |Contratar de serviços          |11         |
+|7           |Agendamento de serviços        |6          |
