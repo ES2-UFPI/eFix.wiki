@@ -39,6 +39,8 @@ meta estabelecida implementando todas as funcionalidades previstas.
 | Total de Pontos | 37         |
 | Duração         | 15 dias    |
 
+Será utilizado integração contínua com Travis CI.
+
 ## Estórias do Sprint
 
 |Numero      |Estória                        |Pontos     |
