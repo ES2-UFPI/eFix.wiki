@@ -31,7 +31,7 @@ meta estabelecida implementando todas as funcionalidades previstas.
 
 ### Retrospectiva do Sprint
 #### Problemas
-- Domínio parcial sobre as tecnologias
+- Pouco domínio sobre as tecnologias
 - Falta de experiência em planejamento de projeto
 - Imprevistos de complexidade para desenvolvimento
 
