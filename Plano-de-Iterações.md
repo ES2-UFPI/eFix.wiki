@@ -62,8 +62,8 @@ meta estabelecida implementando todas as funcionalidades previstas.
 
 | Descrição       | Valor      |
 |-----------------|------------|
-| Data de Início  | ??/10/2019 |
-| Data de Término | ??/10/2019 |
+| Data de Início  | 23/10/2019 |
+| Data de Término | 06/11/2019 |
 | Total de Pontos | 37         |
 | Duração         | 15 dias    |
 
