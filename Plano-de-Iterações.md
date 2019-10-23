@@ -29,6 +29,19 @@
 Os membros realizaram todas as atividades delegadas e em conjunto a equipe alcançou a <br>
 meta estabelecida implementando todas as funcionalidades previstas.
 
+### Retrospectiva do Sprint
+#### Problemas
+- Domínio parcial sobre as tecnologias
+- Falta de experiência em planejamento de projeto
+- Imprevistos de complexidade para desenvolvimento
+
+#### Ações futuras
+- Organizar melhor o projeto
+- Ajustar bugs detectados
+- Implementar integração contínua
+- Melhorar a escrita de código e refatoramento
+- Planejar mais as issues a serem abertas
+
 # Iteração 2
 ## Informações do Sprint
 
