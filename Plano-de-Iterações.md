@@ -29,6 +29,21 @@
 Os membros realizaram todas as atividades delegadas e em conjunto a equipe alcançou a <br>
 meta estabelecida implementando todas as funcionalidades previstas.
 
+### Revisão do Sprint
+#### O que foi planejado
+- Cadastro de serviço
+- Realizar busca por serviço
+- Listar todos os serviços
+- Filtragem de busca por preço
+- Filtragem de busca por categoria
+
+#### O que foi implementado
+- Cadastro de serviço
+- Realizar busca por serviço
+- Listar todos os serviços
+- Filtragem de busca por preço
+- Filtragem de busca por categoria
+
 ### Retrospectiva do Sprint
 #### Problemas
 - Pouco domínio sobre as tecnologias
