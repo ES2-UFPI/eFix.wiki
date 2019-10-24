@@ -78,5 +78,5 @@ Será utilizado integração contínua com Travis CI.
 |3           |Categorias de serviço          |2          |
 |4           |Perfil de prestador de serviço |8          |
 |5           |Alternar entre perfis          |2          |
-|6           |Contratar de serviços          |11         |
+|6           |Contratar serviços             |11         |
 |7           |Agendamento de serviços        |6          |
