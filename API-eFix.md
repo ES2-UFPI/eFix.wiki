@@ -20,7 +20,7 @@ O método não recebe nenhum argumento.
 #### **Retorno**
 O método retorna um *json* com um único campo chamado "servicos" que tem como valor um array contendo um *json* por elemento, sendo estes por sua vez representam um serviço específico com todos os seus dados.
 O método retorna um um erro caso seja impossível realizar a recuperação dos serviços.
-]
+
 ### **getServicesByCategory()**
 Retorna todos os serviços de uma categoria específica.
 
@@ -66,3 +66,55 @@ O método recebe como argumento um *json* contendo os dados do novo serviço. O 
 
 #### **Retorno**
 O método retorna um um erro caso seja impossível realizar a criação do serviço.
+
+### **createCategory()**
+Cria uma categoria com os dados fornecidos no banco de dados.
+#### **Argumentos**
+O método recebe um *json* contendo os dados da nova categoria como argumento.
+
+```
+{
+    "id": "c001",
+    "nome": "Encanador"
+}
+```
+#### **Retorno**
+O método retorna um um erro caso seja impossível realizar a criação da categoria.
+
+### **getCategories()**
+Recupera todos as categorias cadastradas.
+#### **Argumentos**
+O método não recebe nenhum argumento.
+
+#### **Retorno**
+O método retorna um *json* com um único campo chamado "categorias" que tem como valor um array contendo um *json* por elemento, sendo estes por sua vez representam uma categoria específica com todos os seus dados.
+```
+"categorias": {
+    [
+    {
+        "id": "c001",
+        "nome": "Encanador"
+    },
+    {
+        "id": "c002",
+        "nome": "Eletricista"
+    }
+    ]
+}
+```
+
+### **updateCategoryName()**
+Atualiza o nome de uma categoria.
+#### **Argumentos**
+O método recebe um *json* no formato demonstrado contendo o novo nome e o id original como argumento.
+
+#### **Retorno**
+O método retorna um um erro caso seja impossível realizar a criação da categoria.
+
+### **deleteCategory()**
+Deleta uma categoria.
+#### **Argumentos**
+O método recebe um *json* no formato demonstrado representando a categoria a ser deletada como argumento.
+
+#### **Retorno**
+O método retorna um um erro caso seja impossível realizar a criação da categoria.
