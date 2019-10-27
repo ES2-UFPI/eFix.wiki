@@ -30,7 +30,7 @@ O método recebe como argumento uma *String* com o nome da categoria que deve se
 O método retorna um *json* com um único campo chamado "servicos" que tem como valor um array contendo um *json* por elemento, sendo estes por sua vez representam um serviço específico com todos os seus dados.
 O método retorna um um erro caso seja impossível realizar a recuperação dos serviços.
 
-### **getServicesByCategory()**
+### **getServicesById()**
 Retorna um serviço específico.
 
 #### **Argumentos**
@@ -47,6 +47,15 @@ O método recebe como argumento uma *String* com o valor máximo dos serviços q
 #### **Retorno**
 O método retorna um *json* com um único campo chamado "servicos" que tem como valor um array contendo um *json* por elemento, sendo estes por sua vez representam um serviço específico com todos os seus dados.<br>
 O método retorna um um erro caso seja impossível realizar a recuperação do serviço.
+
+### **getServicesSearch()**
+Retorna todos os serviços que contenham no nome as palavras informadas. Palavras com menos de 3 caracteres são desconsideradas.
+
+#### **Argumentos**
+O método recebe como argumento uma *String* com as palavras que o nome do serviço deve ter para ser retornado.<br>
+#### **Retorno**
+O método retorna um *json* com um único campo chamado "servicos" que tem como valor um array contendo um *json* por elemento, sendo estes por sua vez representam um serviço específico com todos os seus dados.
+O método retorna um um erro caso seja impossível realizar a recuperação dos serviços.
 
 ### **createService()**
 Cria um serviço novo no banco de dados.
