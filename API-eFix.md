@@ -12,6 +12,7 @@ Os métodos da API são de acesso assíncrono aos dados contidos no Firebase. Po
 
 
 ## **Metodos da API**
+## Serviços
 ### **getServices()**
 Recupera todos os serviços cadastrados.
 #### **Argumentos**
@@ -76,6 +77,7 @@ O método recebe como argumento um *json* contendo os dados do novo serviço. O 
 #### **Retorno**
 O método retorna um um erro caso seja impossível realizar a criação do serviço.
 
+## Categoria
 ### **createCategory()**
 Cria uma categoria com os dados fornecidos no banco de dados.
 #### **Argumentos**
@@ -127,3 +129,102 @@ O método recebe um *json* no formato demonstrado representando a categoria a se
 
 #### **Retorno**
 O método retorna um um erro caso seja impossível realizar a criação da categoria.
+
+## Usuário
+
+### **createUser()**
+Cria no banco de dados um usuário com os dados fornecidos.
+#### **Argumentos**
+O método recebe um *json* contendo os dados da novo usuário como argumento.
+
+```
+{
+	"nome": "Xonas Texeiro",
+	"senha": "cabadapeste",
+	"email": "meuemail@example.com",
+	"endereco": "Rua do Cangaço, 34555, ZP, Teresina, PI"
+}
+```
+#### **Retorno**
+O método retorna um um erro caso seja impossível realizar a criação.
+
+
+### **getUser()**
+Recupera todos os dados de um usuário.
+#### **Argumentos**
+O método recebe um *id* de usuário como argumento.
+
+#### **Retorno**
+O método retorna um *json* que representa um usuário com todos os seus dados.
+
+### **updateUser()**
+Atualiza os dados de um usuário.
+#### **Argumentos**
+O método recebe um *json* no formato demonstrado contendo o os novos valores como argumento.
+
+#### **Retorno**
+O método retorna um um erro caso seja impossível realizar a atualização.
+
+### **deleteUser()**
+Deleta um usuário.
+#### **Argumentos**
+O método recebe um *id* do usuário a ser deletado como argumento.
+
+#### **Retorno**
+O método retorna um um erro caso seja impossível deletar.
+
+## Prestador
+
+### **createProvider()**
+Cria no banco de dados um prestador com os dados fornecidos.
+#### **Argumentos**
+O método recebe um *json* contendo os dados da novo prestador como argumento.
+
+```
+{
+	"id_usuario": "óusbduaishbahuydtd3lj44hb13oysdoasgtudo3jg4134o1",
+	"bio": "Sou um eletricista muito louco"
+}
+```
+#### **Retorno**
+O método retorna um um erro caso seja impossível realizar a criação.
+
+### **getProvider()**
+Recupera todos os dados de um prestador de serviços.
+#### **Argumentos**
+O método recebe um *id* de prestador como argumento.
+
+#### **Retorno**
+O método retorna um *json* que representa um prestador com todos os seus dados.
+
+### **getProvidersList()**
+Recupera todos os prestadores cadastrados.
+#### **Argumentos**
+O método não recebe nenhum argumento.
+
+#### **Retorno**
+O método retorna um *json* com um único campo chamado "prestadores" que tem como valor um array contendo um *json* por elemento, sendo estes por sua vez representam um prestador específico com todos os seus dados.
+
+### **updateProvider()**
+Atualiza os dados de um prestador.
+#### **Argumentos**
+O método recebe um *json* no formato demonstrado contendo o os novos valores como argumento.
+
+#### **Retorno**
+O método retorna um um erro caso seja impossível realizar a atualização.
+
+### **deleteProvider()**
+Deleta um prestador.
+#### **Argumentos**
+O método recebe um *id* do prestador a ser deletado como argumento.
+
+#### **Retorno**
+O método retorna um um erro caso seja impossível deletar.
+
+### ***changeProviderDisponibility()**
+Troca o status de um prestador.
+#### **Argumentos**
+O método recebe um *id* do prestador a ser atualizado como argumento.
+
+#### **Retorno**
+O método retorna um um erro caso seja impossível modificar.
