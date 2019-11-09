@@ -178,7 +178,7 @@ O método retorna um um erro caso seja impossível deletar.
 ### **createProvider()**
 Cria no banco de dados um prestador com os dados fornecidos.
 #### **Argumentos**
-O método recebe um *json* contendo os dados da novo prestador como argumento.
+O método recebe um *json* contendo os dados do novo prestador como argumento.
 
 ```
 {
@@ -221,10 +221,89 @@ O método recebe um *id* do prestador a ser deletado como argumento.
 #### **Retorno**
 O método retorna um um erro caso seja impossível deletar.
 
-### ***changeProviderDisponibility()**
+### **changeProviderDisponibility()**
 Troca o status de um prestador.
 #### **Argumentos**
 O método recebe um *id* do prestador a ser atualizado como argumento.
 
 #### **Retorno**
 O método retorna um um erro caso seja impossível modificar.
+
+## Contrato
+
+### **createProvider()**
+Cria no banco de dados um contrato com os dados fornecidos.
+#### **Argumentos**
+O método recebe um *json* contendo os dados do novo contrato como argumento.
+
+```
+{
+	"id_prestador": "2f5f7bbeb1024442922992ab22383faae088e3b35957909979dfb65233876c6e",
+	"id_usuario": "34d61fb7f20eb7e0538544b4b09bfb429b02ddc704a3b7f66ab75cb5ba438397",
+	"id_servico": "a05f51c3bbb449a2b391926af22bd510be1acc7995237c69d0e3961cc8d680cb",
+	"data": "10/11/2019"
+}
+```
+#### **Retorno**
+O método retorna um um erro caso seja impossível realizar a criação.
+
+### **getContractList()**
+Recupera todos os contratos.
+#### **Argumentos**
+O método não recebe nenhum argumento.
+
+#### **Retorno**
+O método retorna um *json* com um único campo chamado "contratos" que tem como valor um array contendo um *json* por elemento, sendo estes por sua vez representam um contrato específico com todos os seus dados.
+
+### **getContract()**
+Recupera todos os dados de um contrato.
+#### **Argumentos**
+O método recebe um *id* de contrato commo argumento.
+
+#### **Retorno**
+O método retorna um *json* que representa um contrato com todos os seus dados.
+
+### **updateContract()**
+Atualiza os dados de um contrato.
+#### **Argumentos**
+O método recebe um *json* no formato demonstrado contendo o os novos valores como argumento.
+
+#### **Retorno**
+O método retorna um um erro caso seja impossível realizar a atualização.
+
+### **deleteContract()**
+Deleta um contrato.
+#### **Argumentos**
+O método recebe um *id* do contrato a ser deletado como argumento.
+
+#### **Retorno**
+O método retorna um um erro caso seja impossível deletar.
+
+### **closeContract()**
+Troca o status de um contrato para encerrado.
+#### **Argumentos**
+O método recebe um *id* do contrato a ser atualizado como argumento.
+
+### **getUserContracts()**
+Recupera todos os contratos de um usuário.
+#### **Argumentos**
+O método recebe um *id* de usuário como argumento.
+
+#### **Retorno**
+O método retorna um *json* com um único campo chamado "contratos" que tem como valor um array contendo um *json* por elemento, sendo estes por sua vez representam um contrato específico com todos os seus dados.
+
+### **getProviderContracts()**
+Recupera todos os contratos de um prestador.
+#### **Argumentos**
+O método recebe um *id* de prestador como argumento.
+
+#### **Retorno**
+O método retorna um *json* com um único campo chamado "contratos" que tem como valor um array contendo um *json* por elemento, sendo estes por sua vez representam um contrato específico com todos os seus dados.
+
+### **addContractReview()**
+Adiciona uma avaliação ao contrato.
+#### **Argumentos**
+O método recebe um *id* de contrato como argumento.
+
+#### **Retorno**
+O método não retorna nada em caso de sucesso. Ou um erro em caso de falha.
