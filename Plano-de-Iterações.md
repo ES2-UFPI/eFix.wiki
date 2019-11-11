@@ -91,3 +91,31 @@ Será utilizado integração contínua com Travis CI.
 | Isaías Oliveira    | 1 ponto    | #27, #32, #34, #42           | #27, #32, #34           |
 
 Devido a implicações de organização do projeto, inexperiência de alguns integrantes e principalmente de tempo todos os integrantes deixaram uma atividade a ser feita.
+
+### Revisão do Sprint
+#### O que foi planejado
+- Ordenação da busca de serviço
+- Aprimorar filtragem da busca por serviço
+- Categorias de serviço
+- Perfil de prestador de serviço
+- Alternar entre perfis
+- Contratar serviços
+- Agendamento de serviços
+
+#### O que foi implementado
+- Ordenação da busca de serviço
+- Aprimorar filtragem da busca por serviço
+- Categorias de serviço
+- Perfil de prestador de serviço
+- Alternar entre perfis
+- Contratar serviços (parcialmente)
+
+### Retrospectiva do Sprint
+#### Problemas
+- Inexperiência dos integrantes com a tecnologia (React Native)
+- Organização das atividades e do projeto impossibilitando desenvolvimento paralelo em alguns casos
+- Planejamento do sprint precário com subestimação de algumas estórias
+
+#### Ações futuras
+- Organizar melhor o projeto e as atividades a serem desenvolvidas de modo a possibilitar desenvolvimento em paralelo
+- Discutir e chegar a um consenso sobre as estórias e seus respectivos story points para que não ocorra subestimação ou superestimação das mesmas
