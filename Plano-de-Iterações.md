@@ -83,7 +83,7 @@ Será utilizado integração contínua com Travis CI.
 
 ### Avaliação de Sprint
 
-**Lìder**: Isaías Oliveira [(Isaius)](https://github.com/Isaius)<br>
+**Lìder**: Álvaro Ian [(alvaro-ian)](https://github.com/alvaro-ian)<br>
 - Álvaro Ian: 1 ponto de avaliação
 - Caio Bruno: 1 ponto de avaliação
 - Edson Cavalcante: 1 ponto de avaliação
