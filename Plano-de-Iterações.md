@@ -80,3 +80,11 @@ Será utilizado integração contínua com Travis CI.
 |5           |Alternar entre perfis          |2          |
 |6           |Contratar serviços             |11         |
 |7           |Agendamento de serviços        |6          |
+
+### Avaliação de Sprint
+
+**Lìder**: Isaías Oliveira [(Isaius)](https://github.com/Isaius)<br>
+- Álvaro Ian: 1 ponto de avaliação
+- Caio Bruno: 1 ponto de avaliação
+- Edson Cavalcante: 1 ponto de avaliação
+- Isaías Oliveira: 1 ponto de avaliação
