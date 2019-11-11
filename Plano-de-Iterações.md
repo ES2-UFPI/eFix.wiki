@@ -90,4 +90,4 @@ Será utilizado integração contínua com Travis CI.
 | Edson Bisneto      | 1 ponto    | #26, #29, #35, #39           | #26, #29, #35           |
 | Isaías Oliveira    | 1 ponto    | #27, #32, #34, #42           | #27, #32, #34           |
 
-Devido a implicações de organização do projeto e tempo para desenvolvimento todos os integrantes deixaram uma atividade a ser feito.
+Devido a implicações de organização do projeto, inexperiência de alguns integrantes e principalmente de tempo todos os integrantes deixaram uma atividade a ser feita.
