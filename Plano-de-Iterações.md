@@ -119,3 +119,23 @@ Devido a implicações de organização do projeto, inexperiência de alguns int
 #### Ações futuras
 - Organizar melhor o projeto e as atividades a serem desenvolvidas de modo a possibilitar desenvolvimento em paralelo
 - Discutir e chegar a um consenso sobre as estórias e seus respectivos story points para que não ocorra subestimação ou superestimação das mesmas
+
+# Iteração 3
+## Informações do Sprint
+
+| Descrição       | Valor      |
+|-----------------|------------|
+| Data de Início  | 18/11/2019 |
+| Data de Término | 03/12/2019 |
+| Total de Pontos |            |
+| Duração         | 15 dias    |
+
+Será implementado o uso de testes.
+
+## Estórias do Sprint
+
+|Numero      |Estória                         |Pontos    |
+|------------|--------------------------------|----------|
+|1           |Finalizar Contração de Serviços |          |
+|2           |Listagem de Serviços Contratados|          |
+|3           |Agendamento de Serviços         |          |
