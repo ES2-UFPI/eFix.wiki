@@ -139,3 +139,5 @@ Será implementado o uso de testes.
 |1           |Finalizar Contração de Serviços |          |
 |2           |Listagem de Serviços Contratados|          |
 |3           |Agendamento de Serviços         |          |
+|4           |Listagem de Serviços Prestados  |          |
+|5           |Finalizar e Cancelar Contratos  |          |
