@@ -140,5 +140,5 @@ Será implementado o uso de testes.
 |2           |Listagem de Serviços Contratados|    3      |
 |3           |Agendamento de Serviços         |    10     |
 |4           |Listagem de Serviços Prestados  |     3     |
-|5           |Disponibilidade do Prestador|     5     |
-|6           |Avaliação de Serviço|     5     |
+|5           |Avaliação de Serviço|     5     |
+|6           |Disponibilidade do Prestador|     5     |
