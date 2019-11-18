@@ -127,7 +127,7 @@ Devido a implicações de organização do projeto, inexperiência de alguns int
 |-----------------|------------|
 | Data de Início  | 18/11/2019 |
 | Data de Término | 03/12/2019 |
-| Total de Pontos |            |
+| Total de Pontos | 34         |
 | Duração         | 15 dias    |
 
 Será implementado o uso de testes.
@@ -136,8 +136,9 @@ Será implementado o uso de testes.
 
 |Numero      |Estória                         |Pontos    |
 |------------|--------------------------------|----------|
-|1           |Finalizar Contração de Serviços |          |
-|2           |Listagem de Serviços Contratados|          |
-|3           |Agendamento de Serviços         |          |
-|4           |Listagem de Serviços Prestados  |          |
-|5           |Disponibilidade do Prestador|          |
+|1           |Finalizar Contração de Serviços |    8    |
+|2           |Listagem de Serviços Contratados|    3      |
+|3           |Agendamento de Serviços         |    10     |
+|4           |Listagem de Serviços Prestados  |     3     |
+|5           |Disponibilidade do Prestador|     5     |
+|6           |Avaliação de Serviço|     5     |
