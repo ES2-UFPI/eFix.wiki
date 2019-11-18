@@ -140,4 +140,4 @@ Será implementado o uso de testes.
 |2           |Listagem de Serviços Contratados|          |
 |3           |Agendamento de Serviços         |          |
 |4           |Listagem de Serviços Prestados  |          |
-|5           |Finalizar e Cancelar Contratos  |          |
+|5           |Disponibilidade do Prestador|          |
