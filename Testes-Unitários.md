@@ -8,10 +8,10 @@ npm install   jest --save-dev
 
 Crie uma pasta __tests__. Nesta pasta irão nossas suítes de teste que o Jest executará. Crie um arquivo routes.test.js com o seguinte conteúdo:
 ```
+const supertest = require('supertest');
 //importa os módulos e aqruivos necessários
-const request = require('supertest');
-const server = require('../app.js');
-const sayTDD = require('../helloJest');
+const server = require('../src/router_app');
+const request = supertest(server);
 
 //o que será executado antes de todos os testes
 beforeAll(async () => {
@@ -20,23 +20,18 @@ beforeAll(async () => {
 
 //o que será executado após todos os testes
 afterAll(() => {
-   //o server close irá encerrar nossa aplicação, evitando problemas da porta já estar em uso
-server.close();
 console.log('servidor fechado');
 });
-
 
 describe('inicio dos testes', () => {
    //descrição do caso de testes
    test('acessa a rota da teste e verifica o conteúdo que é exibido ', async () => {
       //qual a rota que ele deve acessar e qual requisição deve fazer
-      const response = await request(server).get('/');
-      //qual o status esperado 
-      expect(response.status).toEqual(200);
+      const response = await request.get('/test');
       //se todos esses passos passarem, verifica o conteúdo exibido dentro desta rota
-      expect(response.text).toContain('<h1>title: Node Express API</h1>');
-
+      expect(response.text).toContain("TDD funcionando!");
    });
+});
 ```
 Agora com o básico feito, vamos criar uma aplicação básica. Crie um arquivo chamado app.js e cole o seguinte código:
 ```
