@@ -60,4 +60,10 @@ const test = router.get('/', function (req, res, next) {
 
 app.use('/', test);
 ```
-Agora, adicionando ao seu arquivo package.json:
+Agora, adicionando ao seu arquivo package.json na parte de scripts:
+```
+"scripts": {
+    "test": "jest --watchAll"
+  },
+```
+Pronto, o teste será rodado.
