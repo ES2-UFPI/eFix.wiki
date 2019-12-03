@@ -18,3 +18,5 @@ public class Singleton {
 }
 ```
 Suas principais vantagens são que ele proporciona um maior controle de acesso às propriedades e métodos da classe em questão e que reduz o consumo de memória, por estabelecer que exista apenas uma instância de tal classe. Uma desvantegem é que com ele não é possível inibir o acesso a essa classe, já que qualquer parte do código pode obter sua instância e ganhar acesso aos dados.
+
+No eFix, um exemplo de singleton é a API, pois ela 
