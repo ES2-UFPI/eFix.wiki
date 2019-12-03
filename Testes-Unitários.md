@@ -62,3 +62,36 @@ Agora, adicionando ao seu arquivo package.json na parte de scripts:
   },
 ```
 Pronto, o teste será rodado.
+
+## Teste Update de Serviços
+
+Esse teste é referente a Issue [#94](https://github.com/ES2-UFPI/eFix/issues/94) feita por Edson Cavalcante de Albuquerque Bisneto. O código referente ao teste pode ser visualizado abaixo: 
+```
+import api from '../src/services/API';
+
+
+it('Update Serviço', async (done) => {
+
+  var json = {
+    categoria: "Encanador",
+    descricao: "Troco canos",
+    id_prestador: "9e73686573656ae66d7a99e3fbbb2912802a3ff0da9d856f75bb8e31c73219ec",
+    id_servico: "e81daf8fbc2af021a87a9340c33572aa7def531a6d330ecb66c2bd42a0d89cf1",
+    nome: "Troca de Canos",
+    preco: "130"
+  }
+
+  var x = null;
+
+  try{
+    const response = await api.updateService(json);
+    x = response;
+  }
+  catch(response){
+      console.log("Error: " + x.status);
+  }
+
+  expect(x.status).toBe(406);
+});
+```
+<p align="justify">    O intuito deste teste é verificar se é possível atualizar os dados de um serviço na API inserindo um id de serviço inexistente. Caso seja possível, o valor recebido da API na constante response.status seria igual a 200 e seria criado um serviço inválido com o id correspondente no banco de dados, caso o contrário retornaria o número 406 e seria enviado no reponse uma mensagem afirmando a invalidez.</p>
