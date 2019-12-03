@@ -126,7 +126,7 @@ Devido a implicações de organização do projeto, inexperiência de alguns int
 | Descrição       | Valor      |
 |-----------------|------------|
 | Data de Início  | 18/11/2019 |
-| Data de Término | 03/12/2019 |
+| Data de Término | 04/12/2019 |
 | Total de Pontos | 34         |
 | Duração         | 15 dias    |
 
