@@ -2,6 +2,7 @@ Os seguintes Padrões de Projeto (Design Patterns) foram utilizados no desenvolv
 
 ## Singleton
 O Singleton é uma padrão criacional extremamente simples e útil que especifica que para uma classe deve existir apenas uma instância de objeto dela que será usada em toda a aplicação, definindo assim um ponto central de acesso a essa instância.
+Exemplo de um Singleton em Java:
 ```
 public class Singleton {
 	private static Singleton instancia;
