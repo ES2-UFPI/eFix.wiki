@@ -3,7 +3,6 @@ Os seguintes Padrões de Projeto (Design Patterns) foram utilizados no desenvolv
 ## Singleton
 O Singleton é uma padrão criacional extremamente simples e útil que especifica que para uma classe deve existir apenas uma instância de objeto dela que será usada em toda a aplicação, definindo assim um ponto central de acesso a essa instância.
 
-{
 public class Singleton {
 	private static Singleton instancia;
 
@@ -16,7 +15,6 @@ public class Singleton {
 		}
 		return instancia;
 	}
-}
 }
 
 Suas principais vantagens são que ele proporciona um maior controle de acesso às propriedades e métodos da classe em questão e que reduz o consumo de memória, por estabelecer que exista apenas uma instância de tal classe. Uma desvantegem é que com ele não é possível inibir o acesso a essa classe, já que qualquer parte do código pode obter sua instância e ganhar acesso aos dados.
