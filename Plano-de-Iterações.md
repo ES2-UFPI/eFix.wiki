@@ -158,6 +158,7 @@ Será implementado o uso de testes.
 - Listagem de Contratos
 - Alternar disponibilidade
 - Criação de horários
+- Avaliação de Serviços
 - Consulta aos contratos
 - Finalização do processo de contrato
 - Agendamento de serviços
@@ -167,6 +168,7 @@ Será implementado o uso de testes.
 - Listagem de Contratos
 - Alternar disponibilidade
 - Criação de horários
+- Avaliação de Serviços
 - Consulta aos contratos
 - Finalização do processo de contrato
 - Agendamento de serviços
