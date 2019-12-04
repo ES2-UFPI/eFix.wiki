@@ -128,5 +128,5 @@ it('Create service with wrong id_prestador', async (done) => {
   done();
 });
 ```
-<p align="justify">    O intuito deste teste é verificar se é possível atualizar os dados de um serviço na API inserindo um id de serviço inexistente. Caso seja possível, o valor recebido da API na constante response.status seria igual a 200 e seria criado um serviço inválido com o id correspondente no banco de dados, caso o contrário retornaria o número 406 e seria enviado no reponse uma mensagem afirmando a invalidez.</p>
+<p align="justify">    O intuito deste teste é verificar se é possível criar um serviço na API inserindo um id de Prestador inexistente. Caso seja possível, o valor recebido da API na constante response.status seria igual a 200 e seria criado um serviço inválido com o id correspondente no banco de dados, caso o contrário retornaria o número 406 e seria enviado no reponse uma mensagem afirmando a invalidez. O teste foi desenvolvido devido ao fato de erros anteriores permitirem que se criassem serviços com id de Prestador invalido, o que causou inúmeras complicações no desenvolvimento, sendo então corrigido</p>
 
