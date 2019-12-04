@@ -142,3 +142,31 @@ Será implementado o uso de testes.
 |4           |Listagem de Serviços Prestados  |     3     |
 |5           |Avaliação de Serviço|     5     |
 |6           |Disponibilidade do Prestador|     5     |
+
+### Avaliação de Sprint
+
+| Integrante         | Avaliação  | Issues atribuídas            | Issues concluídas       |
+|--------------------|------------|------------------------------|-------------------------|
+| Álvaro Ian          | 1 ponto    | #41, #84, #83, #102                | #41, #84, #83,#102           |
+| Caio Bruno          | 1 ponto    | #39, #79, #100               | #39, #79, #100          |
+| Edson Bisneto(Líder)| 1 ponto    | #42, #80, #81, #94           | #42, #80, #81, #94      |
+| Isaías Oliveira    | 1 ponto    | #40, #82, #91, #98            | #40, #82, #91, #98      |
+
+### Revisão do Sprint
+#### O que foi planejado
+- Listagem de Serviços do Prestador
+- Listagem de Contratos
+- Alternar disponibilidade
+- Criação de horários
+- Consulta aos contratos
+- Finalização do processo de contrato
+- Agendamento de serviços
+
+#### O que foi implementado
+- Listagem de Serviços do Prestador
+- Listagem de Contratos
+- Alternar disponibilidade
+- Criação de horários
+- Consulta aos contratos
+- Finalização do processo de contrato
+- Agendamento de serviços
