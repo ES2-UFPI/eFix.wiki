@@ -6,7 +6,7 @@ Para instalar execute
 npm install   jest supertest --save-dev
 ```
 
-Crie uma pasta `__tests __`. Nesta pasta irão nossas suítes de teste que o Jest executará. Crie um arquivo routes.test.js com o seguinte conteúdo:
+Crie uma pasta `__tests __`. Nesta pasta irão nossas suítes de teste que o Jest executará. Crie um arquivo *routes.test.js* com o seguinte conteúdo:
 ```
 const supertest = require('supertest');
 //importa os módulos e aqruivos necessários
@@ -40,7 +40,7 @@ Experimente agora rodar seu teste. Adicione ao seu arquivo *package.json* na par
   },
 ```
 Agora tente executar `npm test`.<br>
-Claramente irá falhar, pois ainda não implementamos a API para receber e tratar a requisição, mas isso é a ideia de Teste Drive Development. Fazer o teste primeiro, que irá falhar, depois fazê-lo passar no teste implementando o que está sendo testado. <br>
+Claramente irá falhar, pois ainda não implementamos o servidor para receber e tratar a requisição, mas isso é a ideia de Teste Drive Development. Fazer o teste primeiro, que irá falhar, depois fazê-lo passar no teste implementando o que está sendo testado. <br>
 Agora com o básico feito, vamos criar uma aplicação básica para fazer nosso teste passar. Crie um arquivo chamado *app.js* ao lado da pasta `__tests__` e cole o seguinte código:
 ```
 const http = require('http');
