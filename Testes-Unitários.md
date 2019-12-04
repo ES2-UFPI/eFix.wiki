@@ -1,9 +1,9 @@
 ## Configurando Jest
 
-Para rodar os testes utilizaremos o Jest, um runner de testes unitários para JavaScript tido como o padrão.
+Para rodar os testes utilizaremos o Jest, um runner de testes unitários para JavaScript tido como o padrão e o Supertest que serve para realizar ou simular requisições HTTP para a API.
 Para instalar execute
 ```
-npm install   jest --save-dev
+npm install   jest supertest --save-dev
 ```
 
 Crie uma pasta __tests__. Nesta pasta irão nossas suítes de teste que o Jest executará. Crie um arquivo routes.test.js com o seguinte conteúdo:
