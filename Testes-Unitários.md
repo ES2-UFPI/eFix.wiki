@@ -101,7 +101,7 @@ it('Update Serviço', async (done) => {
 
 ## Teste Criação de Serviço na API sem Id de Prestador
 
-Esse teste foi desenvolvido na Issue [#94](https://github.com/ES2-UFPI/eFix/issues/100) feita por Caio Bruno Brito de Medeiros. O código referente ao teste pode ser visualizado abaixo: 
+Esse teste foi desenvolvido na Issue [#100](https://github.com/ES2-UFPI/eFix/issues/100) feita por Caio Bruno Brito de Medeiros. O código referente ao teste pode ser visualizado abaixo: 
 ```
 it('Create service with wrong id_prestador', async (done) => {
 
