@@ -134,4 +134,4 @@ it('Create service with wrong id_prestador', async (done) => {
 Foi testado as operações básicas de Criar, Ler, Atualizar e Deletar horários de um prestador, tanto teste para dar certo quanto para darem errado, mas um erro esperado, resultando em dois testes para cada funcionalidade. Ao todo estes 8 testes foram feitos referentes ao que foi implementado na issue [#40](https://github.com/ES2-UFPI/eFix/issues/40). O testes podem ser encontrados no arquivo [schedule.tests.js](https://github.com/ES2-UFPI/eFix/blob/dev/api/__tests__/integration/schedule.test.js) que são definidos com a função `it()`.
 
 ## Teste update de prestador com id inválido
-Foi feito um teste para a requisição da API de atualizar informações de um prestador na issue [#102](https://github.com/ES2-UFPI/eFix/issues/102). Primeiramente foi desenvolvido tal teste para a api, e em seguida foi desenvolvido a solução para o teste, seguindo o processo TDD.
+Foi feito um teste para a requisição da API de atualizar informações de um prestador na issue [#102](https://github.com/ES2-UFPI/eFix/issues/102). Primeiramente foi desenvolvido o teste e em seguida a solução para o teste, seguindo o processo TDD.
