@@ -10,7 +10,7 @@ Crie uma pasta __tests__. Nesta pasta irão nossas suítes de teste que o Jest e
 ```
 const supertest = require('supertest');
 //importa os módulos e aqruivos necessários
-const server = require('../src/router_app');
+const server = require('./app');
 const request = supertest(server);
 
 //o que será executado antes de todos os testes
@@ -46,7 +46,7 @@ const express = require('express');
 const app = express();
 const router = express.Router();
 
-const test = router.get('/', function (req, res, next) {
+const test = router.get('/test', function (req, res, next) {
     res.status(200).send({
         title: "Node Express API",
         version: "0.0.1"
@@ -61,7 +61,7 @@ Agora, adicionando ao seu arquivo package.json na parte de scripts:
     "test": "jest --watchAll"
   },
 ```
-Pronto, o teste será rodado.
+Agora basta executar o comando `npm test` e pronto, o teste será rodado.
 
 ## Teste Update de Serviços
 
