@@ -68,7 +68,7 @@ Agora basta executar o comando `npm test` e pronto, o teste será rodado.
 
 ## Teste Update de Serviços
 
-Esse teste é referente a Issue [#94](https://github.com/ES2-UFPI/eFix/issues/94) feita por Edson Cavalcante de Albuquerque Bisneto. O código referente ao teste pode ser visualizado abaixo: 
+Esse teste é referente a Issue [#94](https://github.com/ES2-UFPI/eFix/issues/94) feita por Edson Cavalcante de Albuquerque Bisneto. O código referente ao teste pode ser visualizado abaixo e em [app.test.js](https://github.com/ES2-UFPI/eFix/blob/dev/__tests__/app.test.js): 
 ```
 import api from '../src/services/API';
 
@@ -101,7 +101,7 @@ it('Update Serviço', async (done) => {
 
 ## Teste Criação de Serviço na API sem Id de Prestador
 
-Esse teste foi desenvolvido na Issue [#100](https://github.com/ES2-UFPI/eFix/issues/100) feita por Caio Bruno Brito de Medeiros. O código referente ao teste pode ser visualizado abaixo: 
+Esse teste foi desenvolvido na Issue [#100](https://github.com/ES2-UFPI/eFix/issues/100) feita por Caio Bruno Brito de Medeiros. O código referente ao teste pode ser visualizado abaixo e em [app.test.js](https://github.com/ES2-UFPI/eFix/blob/dev/__tests__/app.test.js): 
 ```
 it('Create service with wrong id_prestador', async (done) => {
 
