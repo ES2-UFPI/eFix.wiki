@@ -22,3 +22,13 @@ public class Singleton {
 Suas principais vantagens são que ele proporciona um maior controle de acesso às propriedades e métodos da classe em questão e que reduz o consumo de memória, por estabelecer que exista apenas uma instância de tal classe. Uma desvantegem é que com ele não é possível inibir o acesso a essa classe, já que qualquer parte do código pode obter sua instância e ganhar acesso aos dados.
 
 No eFix esse padrão foi implementado pela API, pois ela possui apenas uma instância tratada no arquivo API.js e pode ser acessada dessa forma por qualquer parte do código, centralizando em si todas as requisições a serem feitas para se comunicar com o banco de dados.
+
+## Proxy
+
+O Padrão de projeto Proxy é um padrão Estrutural definido pelo GoF (Gang of Four). O seu objetivo principal é encapsular um objeto através de um outro objeto que possui a mesma interface, de forma que o segundo objeto, conhecido como “Proxy”, controla o acesso ao primeiro, que é o objeto real.
+
+Abaixo vemos um diagrama que exemplifica visualmente o padrão Proxy.
+
+
+
+As vantagens desse padrão são que ele permite deixar transparente o local (endereço) do objeto real. O cliente não precisa conhecer se o objeto é remoto ou não, este tipo de proxy é conhecido como Remote Proxy. Também é útil para realizar otimizações, como cache de objetos. Também pode ser implementado rotinas de logs e controle de acesso (segurança). Este tipo de proxy é conhecido como Virtual Proxy.
