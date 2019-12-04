@@ -136,4 +136,4 @@ Foi testado as operações básicas de Criar, Ler, Atualizar e Deletar horários
 ## Teste update de prestador com id inválido
 Foi feito um teste para a requisição da API de atualizar informações de um prestador na [issue 102](https://github.com/ES2-UFPI/eFix/issues/102). Primeiramente foi desenvolvido o teste e em seguida a solução para o teste, seguindo o processo TDD. Detalhes de implementação e código podem ser vistos nos commits da issue referida anteriormente.
 
-Com a implementação desse teste foi corrigido um erro existente na requisição que permitia que fosse feito um update para um prestador de serviço inexistente no banco de dados. Teste desevolvido por Álvaro Ian de Andrade Sousa.
+Com a implementação do teste foi corrigido um erro existente na requisição que permitia que fosse feito um update para um prestador de serviço inexistente no banco de dados. Teste desevolvido por Álvaro Ian de Andrade Sousa.
