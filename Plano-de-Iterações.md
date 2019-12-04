@@ -172,3 +172,12 @@ Será implementado o uso de testes.
 - Consulta aos contratos
 - Finalização do processo de contrato
 - Agendamento de serviços
+
+### Retrospectiva do Sprint
+#### Problemas
+- Falta de conhecimento sobre o funcionamento de alguns componenetes utilizados
+- Comunicação com o banco de dados não funcionando corretamente
+
+#### Ações futuras
+- Procurar melhorar a API, tentando deixar a mesma menos sobrecarregada.
+- Planejar os testes melhor.
